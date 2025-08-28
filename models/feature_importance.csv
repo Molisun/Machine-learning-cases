@@ -1,0 +1,15 @@
+feature,importance
+order_year,0.4345212
+order_quarter,0.122451656
+order_month,0.09277727
+MRP_encoded,0.056352932
+Customer_encoded,0.04469746
+Plan Week_encoded,0.044415046
+是否铝制_encoded,0.034822427
+电机型号_encoded,0.029041938
+功率_kW,0.02838498
+Type_encoded,0.027662389
+order_dayofweek,0.02453879
+Open,0.021961097
+极数,0.021183973
+产品类别_encoded,0.01718896
